@@ -30,6 +30,8 @@ Progress on each problem is tracked via [GitHub Issues](https://github.com/Jamie
 
 Commits follow the format `P<n>: Commit Message (#issue)`, referencing the issue, with `Closes #issue` on the commit that completes it
 
+The graphics (issue [#9](https://github.com/JamieWalshDev/computational-theory/issues/9)) are developed on the [`graphics` branch](https://github.com/JamieWalshDev/computational-theory/tree/graphics), where their individual commits can be seen.
+
 ### Code style
 
 `problems.ipynb` is checked for basic PEP 8 issues (line length, trailing whitespace, comma spacing) via a script at `roughwork/list_notebook.py`, which does linting from scratch.

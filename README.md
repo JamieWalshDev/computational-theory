@@ -8,8 +8,11 @@ Clone the repo, then install dependencies with [pip](https://pip.pypa.io/en/stab
 
 ```bash
 git clone https://github.com/JamieWalshDev/computational-theory.git
+cd computational-theory
 pip install -r requirements.txt
 ```
+
+The scripts in `roughwork/` that made the graphics in `img/` also need Matplotlib (`pip install matplotlib`), but the notebook itself does not.
 
 ## Usage
 
